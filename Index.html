@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Family Cloud</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f5fa;
+  color: #202b3c;
+}
+header {
+  background: #172554;
+  color: white;
+  padding: 28px 20px;
+  text-align: center;
+}
+header h1 { margin: 0 0 8px; }
+.container { padding: 24px 18px; max-width: 900px; margin: auto; }
+.welcome { text-align: center; margin-bottom: 25px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.card {
+  background: white;
+  padding: 28px 12px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 3px 12px #00000010;
+  cursor: pointer;
+}
+.card .icon { font-size: 42px; }
+.card h3 { margin-bottom: 5px; }
+.card p { color: #64748b; font-size: 13px; }
+footer { text-align: center; padding: 25px; color: #64748b; }
+@media(min-width:650px) {
+  .grid { grid-template-columns: repeat(4, 1fr); }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>☁️ Family Cloud</h1>
+  <p>Our Memories, Our Family, Our World</p>
+</header>
+
+<div class="container">
+  <div class="welcome">
+    <h2>Welcome to Our Family</h2>
+    <p>Everything special, in one place ❤️</p>
+  </div>
+
+  <div class="grid">
+    <div class="card" onclick="openSection('Photos')">
+      <div class="icon">📸</div>
+      <h3>Photos</h3>
+      <p>Family pictures</p>
+    </div>
+
+    <div class="card" onclick="openSection('Videos')">
+      <div class="icon">🎬</div>
+      <h3>Videos</h3>
+      <p>Special moments</p>
+    </div>
+
+    <div class="card" onclick="openSection('Documents')">
+      <div class="icon">📁</div>
+      <h3>Documents</h3>
+      <p>Important files</p>
+    </div>
+
+    <div class="card" onclick="openSection('Family Files')">
+      <div class="icon">👨‍👩‍👧‍👦</div>
+      <h3>Family Files</h3>
+      <p>Personal memories</p>
+    </div>
+  </div>
+</div>
+
+<footer>Made with ❤️ for our family</footer>
+
+<script>
+function openSection(name) {
+  alert(name + " section will be available soon!");
+}
+</script>
+</body>
+</html>
