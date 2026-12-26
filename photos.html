@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Family Photos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial;
+      background: #f2f4f8;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      color: #263b59;
+    }
+    .upload {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      margin-top: 25px;
+    }
+    img {
+      width: 100%;
+      max-width: 250px;
+      margin: 10px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>My Family Photos</h1>
+
+<div class="upload">
+  <h3>Upload Your Photos</h3>
+  <input type="file" id="photoInput" accept="image/*" multiple>
+  <div id="gallery"></div>
+</div>
+
+<script>
+document.getElementById("photoInput").addEventListener("change", function() {
+  const gallery = document.getElementById("gallery");
+  gallery.innerHTML = "";
+
+  Array.from(this.files).forEach(file => {
+    const img = document.createElement("img");
+    img.src = URL.createObjectURL(file);
+    gallery.appendChild(img);
+  });
+});
+</script>
+
+</body>
+</html>
